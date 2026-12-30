@@ -1,0 +1,23 @@
+#+title: Ігнорування git
+
+* Скелет
+
+#+begin_src gitignore :noweb yes :tangle .gitignore
+  <<Резервні>>
+
+  <<Збірка>>
+#+end_src
+
+* Резервні копії редакторів
+
+#+begin_src gitignore :noweb-ref Резервні
+  *~
+#+end_src
+
+* Збірка
+
+Скомпільовані ~elisp~-файли.
+
+#+begin_src gitignore :noweb-ref Збірка
+  *.elc
+#+end_src
